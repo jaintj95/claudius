@@ -1,0 +1,26 @@
+{
+  "name": "openai-tts-web-app",
+  "version": "1.0.0",
+  "description": "A simple web app that converts text to speech using OpenAI's TTS API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "openai",
+    "tts",
+    "text-to-speech",
+    "web-app"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "openai": "^4.20.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
